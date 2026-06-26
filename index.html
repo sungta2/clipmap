@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클립맵 (ClipMap) — 숏폼 속 그 장소, 지도에 저장하세요</title>
+<meta name="description" content="인스타그램·유튜브 숏폼 링크를 저장하면 영상과 캡션에서 장소를 자동으로 찾아 지도에 핀으로 정리해 주는 서비스, 클립맵.">
+<style>
+  :root{ --g1:#1FB57A; --g2:#0E8C8C; --ink:#13322B; --muted:#5b6b66; --bg:#f6faf8; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:960px; margin:0 auto; padding:0 22px; }
+  header{ background:linear-gradient(135deg,var(--g1),var(--g2)); color:#fff; padding:72px 0 64px; }
+  .brand{ display:flex; align-items:center; gap:16px; }
+  .brand h1{ font-size:30px; letter-spacing:-.5px; }
+  .brand .en{ opacity:.8; font-weight:500; font-size:15px; margin-top:2px; }
+  .hero h2{ font-size:38px; line-height:1.25; letter-spacing:-1px; margin:34px 0 14px; }
+  .hero p{ font-size:18px; opacity:.92; max-width:560px; }
+  .tag{ display:inline-block; margin-top:26px; background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.35); padding:8px 16px; border-radius:999px; font-size:14px; }
+  section{ padding:60px 0; }
+  h3{ font-size:24px; letter-spacing:-.5px; margin-bottom:28px; }
+  .steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .card{ background:#fff; border:1px solid #e6efeb; border-radius:18px; padding:26px 22px; box-shadow:0 6px 24px rgba(14,140,140,.06); }
+  .card .n{ display:inline-flex; width:34px; height:34px; align-items:center; justify-content:center; background:linear-gradient(135deg,var(--g1),var(--g2)); color:#fff; border-radius:10px; font-weight:700; margin-bottom:14px; }
+  .card h4{ font-size:17px; margin-bottom:6px; }
+  .card p{ color:var(--muted); font-size:15px; }
+  .kakao{ background:#fff; border-radius:20px; padding:34px; border:1px solid #e6efeb; }
+  .kakao ul{ margin:14px 0 0 0; padding-left:0; list-style:none; }
+  .kakao li{ position:relative; padding:8px 0 8px 26px; color:#33433e; }
+  .kakao li:before{ content:"📍"; position:absolute; left:0; }
+  .meta{ display:flex; flex-wrap:wrap; gap:10px 28px; color:var(--muted); font-size:14px; margin-top:14px; }
+  footer{ padding:40px 0 70px; color:var(--muted); font-size:14px; border-top:1px solid #e6efeb; }
+  @media(max-width:680px){ .steps{ grid-template-columns:1fr; } .hero h2{ font-size:30px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <svg width="56" height="56" viewBox="0 0 512 512" aria-label="ClipMap" style="border-radius:14px;filter:drop-shadow(0 6px 16px rgba(0,0,0,.2))">
+        <defs><linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1FB57A"/><stop offset="1" stop-color="#0E8C8C"/></linearGradient></defs>
+        <rect width="512" height="512" rx="113" fill="url(#bg)"/>
+        <path fill="#fff" d="M256 405C244 385 164 292 164 216C164 158 204 116 256 116C308 116 348 158 348 216C348 292 268 385 256 405Z"/>
+        <path fill="url(#bg)" d="M235 177L235 237L292 207Z"/>
+      </svg>
+      <div><h1>클립맵</h1><div class="en">ClipMap</div></div>
+    </div>
+    <div class="hero">
+      <h2>숏폼 속 그 장소,<br>지도에 저장하세요.</h2>
+      <p>인스타그램·유튜브 숏폼 링크만 저장하면, 영상과 캡션에서 장소를 자동으로 찾아 카카오맵에 핀으로 정리해 드려요. 다시 영상을 뒤지지 않아도 됩니다.</p>
+      <span class="tag">소셜 네트워킹 · 장소 큐레이션</span>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h3>어떻게 쓰나요</h3>
+    <div class="steps">
+      <div class="card"><span class="n">1</span><h4>링크 저장</h4><p>마음에 든 인스타 릴스·유튜브 쇼츠 링크를 클립맵에 붙여넣어요.</p></div>
+      <div class="card"><span class="n">2</span><h4>장소 자동 인식</h4><p>영상·캡션·이미지에서 가게/여행지 이름을 자동으로 추출해요.</p></div>
+      <div class="card"><span class="n">3</span><h4>지도에서 한눈에</h4><p>찾은 장소를 카카오맵에 핀으로 모아 두고, 길찾기로 바로 이어요.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kakao">
+      <h3 style="margin-bottom:8px">카카오맵을 이렇게 활용합니다</h3>
+      <p style="color:var(--muted)">영상에서 추출한 장소를 실제 지도 위치로 연결하는 핵심 단계에 카카오 로컬/맵 API를 사용합니다.</p>
+      <ul>
+        <li>추출한 장소명·주소를 <b>카카오 로컬 키워드/주소 검색</b>으로 조회해 좌표·도로명주소·카테고리를 확보</li>
+        <li>확보한 좌표로 <b>카카오맵에 핀을 표시</b>하고 저장한 장소를 한 지도에서 모아보기</li>
+        <li>위치가 모호하면 <b>주소 검색으로 좌표를 보정</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong>클립맵 (ClipMap)</strong>
+    <div class="meta">
+      <span>운영: 사부자</span>
+      <span>카테고리: 소셜 네트워킹</span>
+      <span>문의: actoy1606@gmail.com</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
